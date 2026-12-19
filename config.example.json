@@ -1,0 +1,5 @@
+{
+  "tenantId": "YOUR-ENTRA-TENANT-ID",
+  "clientId": "YOUR-APPLICATION-CLIENT-ID",
+  "user": "your-user@your-tenant.onmicrosoft.com"
+}

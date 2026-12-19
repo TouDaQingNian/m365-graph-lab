@@ -1,0 +1,18 @@
+{
+  "name": "m365-drive-insights",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only OneDrive storage and service insights using Microsoft Graph",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node index.mjs --demo",
+    "start": "node index.mjs --live"
+  },
+  "dependencies": {
+    "@azure/msal-node": "7.2.5"
+  }
+}
